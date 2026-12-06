@@ -26,4 +26,4 @@ Built for ISRO Bharatiya Antariksh Hackathon (BAH) 2026.
 ---
 > Last updated: 6 Dec 2026
 > Status: Open for improvements.
-> Focus: Clean code & clear docs.
+> Focus: Small, steady improvements.
