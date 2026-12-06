@@ -25,5 +25,5 @@ HeatWise AI is a geospatial AI/ML framework developed for ISRO BAH 2026 to ident
 Built for ISRO Bharatiya Antariksh Hackathon (BAH) 2026.
 ---
 > Last updated: 6 Dec 2026
-> Status: Actively maintained.
+> Status: Open for improvements.
 > Focus: Clean code & clear docs.
